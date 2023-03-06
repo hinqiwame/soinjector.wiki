@@ -1,4 +1,4 @@
-welcome to the soinjector wiki!
+**welcome to the soinjector wiki!**
 
 # introduction 
 the injector is a command-line tool that allows you to inject a shared library (i.e., a ".so" file) into a running process. this can be useful for a variety of purposes, including debugging, profiling, and modifying the behavior of an application at runtime.
@@ -23,5 +23,6 @@ the injector has some limitations that you should be aware of:
 - the injector currently only supports x86_64 architectures.
 - the injector may not work with all applications or libraries. some libraries may not be compatible with the dynamic loading mechanism used by the injector, or may have their own mechanisms for preventing injection.
 - injecting libraries into a running process can be a dangerous operation, and can potentially crash the target process or cause other unintended behavior. use the injector with caution and make sure you understand the implications of what you are doing. <br><br>
----
+
+# conclusion
 injector is a powerful tool for injecting shared libraries into running processes. with careful use and an understanding of its limitations, it can be a valuable tool for debugging and modifying the behavior of applications at runtime.
