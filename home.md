@@ -20,7 +20,7 @@ this will create a standalone binary called "injector" that you can use to injec
 # limitations
 the injector has some limitations that you should be aware of:
 - the target process must be running on the same machine as the injector.
-- the injector currently only supports x86_64 architectures.
+- the injector previously only supported x86_64 architectures, but now supports both 32-bit and 64-bit architectures.
 - the injector may not work with all applications or libraries. some libraries may not be compatible with the dynamic loading mechanism used by the injector, or may have their own mechanisms for preventing injection.
 - injecting libraries into a running process can be a dangerous operation, and can potentially crash the target process or cause other unintended behavior. use the injector with caution and make sure you understand the implications of what you are doing. <br><br>
 
